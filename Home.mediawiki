@@ -1,0 +1,5 @@
+= Zielsetzung =
+Das Tutorial soll eine systematische Einführung in das Programmiersystem '''Flutter''' anbieten.
+
+Anhand von Beispielen wird der Aufbau von GUI-Programmen erklärt.
+
