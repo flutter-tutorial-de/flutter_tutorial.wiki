@@ -3,3 +3,8 @@ Das Tutorial soll eine systematische Einführung in das Programmiersystem '''Flu
 
 Anhand von Beispielen wird der Aufbau von GUI-Programmen erklärt.
 
+= Inhalt =
+* [[Installation]]
+* [[Das erste Programm]]
+* [[Das Paket GetX]]
+* [[Ein einfaches Formular]]
