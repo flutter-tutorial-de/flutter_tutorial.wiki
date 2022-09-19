@@ -2,10 +2,14 @@
 
 <pre>
 sudo apt install git curl xz-tools unzip zip
-BASE=/home/ws/flutter
+BASE=/opt
 mkdir -p $BASE
 cd /tmp
 curl https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.3.2-stable.tar.xz
 cd $BASE
-git clone https://github.com/flutter/flutter.git -b stable 
+git clone https://github.com/flutter/flutter.git -b stable
+apt install clang cmake ninja-build libgtk-3-dev chromium
+ln -s /opt/flutter/bin/dart /usr/local/bin
+ln -s /opt/flutter/bin/flutter /usr/local/bin
 </pre>
+* Download AndroidStudio von https://developer.android.com/studio
