@@ -3,3 +3,4 @@
 * [[Das erste Programm]]
 * [[Das Paket GetX]]
 * [[Ein einfaches Formular]]
+* [[Ein Menü]]
