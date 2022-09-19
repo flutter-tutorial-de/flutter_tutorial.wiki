@@ -1,0 +1,11 @@
+= Installation unter Linux =
+
+<pre>
+sudo apt install git curl xz-tools unzip zip
+BASE=/home/ws/flutter
+mkdir -p $BASE
+cd /tmp
+curl https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.3.2-stable.tar.xz
+cd $BASE
+git clone https://github.com/flutter/flutter.git -b stable 
+</pre>
