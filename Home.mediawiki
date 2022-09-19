@@ -8,3 +8,5 @@ Anhand von Beispielen wird der Aufbau von GUI-Programmen erklärt.
 * [[Das erste Programm]]
 * [[Das Paket GetX]]
 * [[Ein einfaches Formular]]
+* [[Eine zweite Seite]]
+* [[Ein Menü]]
